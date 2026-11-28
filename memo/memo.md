@@ -1,0 +1,11 @@
+# Checkout promise policy | Decision memo
+
+**Decision.** Keep the current estimate as the control. Pilot an order-specific P90 in the Southeast, stratifying by seller history. Hold the North and Northeast on the current policy while collecting more delivery outcomes. Delay expansion into the South and Central-West until the pilot establishes a conversion benefit and an acceptable late rate.
+
+**Why start there.** The Southeast supplied 9,116 of 12,845 held-out deliveries. Its unrounded P90 covered 92.0% of orders from emerging sellers and 93.7% from established sellers (at least 50 prior completed orders). Coverage in the North was 86.4% and 83.6%, respectively. Northeast coverage was also below 90% in both tiers. Route, seller historical median and geographic distance made the largest average contributions to the point forecast.
+
+**What the replay says.** On May-June 2018 orders, global P90 shortened the average displayed promise from 25.84 to 19.24 days and raised simulated lateness from 4.00% to 6.38%. The unconstrained optimizer chose P50 for both seller tiers in every region. It shortened promises to 11.12 days but raised simulated lateness to 27.88%. Its simulated cost fell 46.0% under an assumed cost of 0.05 units per promised day and one unit per review star. Olist records purchases only. Conversion lift and repeat-purchase value still require measurement.
+
+**Customer cost.** In 4,808 reviewed orders with comparable estimated lateness risk, late delivery was associated with 0.55 fewer stars after weighting (95% interval 0.29 to 0.80 fewer). Tighter overlap trimming reduced the estimate to 0.33 fewer stars. Residual imbalance, review selection and unmeasured disruptions limit the causal interpretation. The replay assumes a broken shorter promise affects customers like a broken historical promise.
+
+**Experiment.** Randomize eligible Southeast customers persistently between the existing promise and calendar-rounded P90, within seller tier. Log every eligible checkout impression, assignment and displayed date. Measure paid orders per eligible checkout and monitor late rate, review response and score, cancellations and repeat purchase. Set a maximum acceptable increase in lateness and power the experiment from recent conversion data before launch. Wait for delivery and review follow-up before deciding on expansion.

@@ -1,0 +1,17 @@
+numpy==2.4.4
+pandas==3.0.2
+pyarrow==24.0.0
+matplotlib==3.10.8
+lightgbm==4.7.0
+scikit-learn==1.8.0
+scipy==1.17.1
+fastapi==0.135.2
+pydantic==2.12.5
+uvicorn==0.42.0
+streamlit==1.57.0
+joblib==1.5.3
+pytest==9.1.1
+httpx==0.28.1
+psycopg[binary]==3.3.5
+requests==2.32.5
+kaggle==1.7.4.5

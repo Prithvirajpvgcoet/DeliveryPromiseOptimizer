@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-olist_local}
+      POSTGRES_DB: olist
+    ports: ["127.0.0.1:55432:5432"]
+    volumes: ["olist:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d olist"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  api:
+    build: .
+    ports: ["8000:8000"]
+  dashboard:
+    build: .
+    command: streamlit run app/dashboard.py --server.address=0.0.0.0 --server.port=8501
+    ports: ["8501:8501"]
+    environment:
+      API_URL: http://api:8000
+volumes:
+  olist:
